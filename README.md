@@ -1,6 +1,13 @@
+<div align="center">
+  <img src="https://views-counter.vercel.app/badge?pageId=windyyday&leftColor=a53bb8&rightColor=38383e&type=total&label=windyy+wins&style=none" alt="Views Counter" alt="Centered Image"/>
+  
+$\color{#6d2e78}{✦}$
 
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31pzbpvuig6zejq5xdoa274s3pz4&cover_image=false&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&bar_color=149ccd&bar_color_cover=false">
-  </a>
-</p>
+<img src="https://i.pinimg.com/736x/7e/9a/af/7e9aaf1a6a461b2feefe07666764d568.jpg" width="500" alt="Shinko Windy & Biko Pegasus" />
+
+
+$\color{#a7ad97}{\text{❝ That's one small step for a horse , ❞}}$
+
+$\color{#a7ad97}{\text{❝ One giant leap for mankind . ❞}}$
+
+</div>
